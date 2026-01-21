@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+*.egg-info/
+dist/
+build/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Qt
+*.qmlc
+*.jsc
+
+# Project specific
+*.log
+
+# Temporary files created by mistake
+=3.5
+=4.8
+=6.5
+libgl1-mesa-glx
+libgtk-3-0~
+libjpeg-dev
+To
